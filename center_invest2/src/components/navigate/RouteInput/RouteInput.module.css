@@ -1,0 +1,150 @@
+.tabContent {
+    background: var(--white);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  
+  .uploadSection h3,
+  .manualInputSection h3,
+  .mapInputSection h3 {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  
+  .fileUpload {
+    margin-bottom: 1rem;
+  }
+  
+  .uploadBtn {
+    display: block;
+    padding: 0.75rem 1rem;
+    background: var(--white);
+    color: var(--text-primary);
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: 1px solid var(--border);
+    font-weight: 500;
+  }
+  
+  .uploadBtn:hover {
+    border-color: var(--accent-green);
+  }
+  
+  .fileInfo {
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    text-align: center;
+  }
+  
+  .demoBtn {
+    width: 100%;
+    padding: 0.75rem;
+    background: var(--white);
+    color: var(--text-primary);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+  }
+  
+  .demoBtn:hover {
+    border-color: var(--accent-green);
+  }
+  
+  .manualInputSection {
+    background: var(--white);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+  }
+  
+  .addressInputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  
+  .addressInput {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .prioritySelect {
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--white);
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .addBtn {
+    padding: 0.75rem;
+    background: var(--accent-green);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+    font-weight: 500;
+  }
+  
+  .addBtn:hover {
+    background: var(--accent-green-hover);
+  }
+  
+  .timeInputs {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+  }
+  
+  .timeInputs label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    min-width: 120px;
+  }
+  
+  .timeInputs input {
+    padding: 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  .mapInputSection {
+    background: var(--white);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    text-align: center;
+  }
+  
+  .mapInputSection p {
+    margin-bottom: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+  }
+  
+  .mapInputSettings {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  @media (max-width: 768px) {
+    .addressInputGroup {
+      flex-direction: column;
+    }
+  }

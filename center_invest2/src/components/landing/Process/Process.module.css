@@ -1,0 +1,47 @@
+.processSteps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-top: 4rem;
+  }
+  
+  .step {
+    text-align: center;
+  }
+  
+  .stepNumber {
+    width: 80px;
+    height: 80px;
+    background: var(--accent-green);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0 auto 2rem;
+    transition: transform 0.2s;
+  }
+  
+  .step:hover .stepNumber {
+    transform: scale(1.1);
+  }
+  
+  .step h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .step p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    font-size: 1rem;
+  }
+  
+  @media (max-width: 768px) {
+    .processSteps {
+      grid-template-columns: 1fr;
+    }
+  }

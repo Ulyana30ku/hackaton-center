@@ -1,0 +1,89 @@
+.routeDetails {
+    padding: 1.5rem;
+    background: var(--white);
+    border-top: 1px solid var(--border);
+  }
+  
+  .routeDetails h3 {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  
+  .schedule {
+    margin-top: 1rem;
+  }
+  
+  .scheduleItem {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 0.5rem;
+    background: var(--card-bg-1);
+    border-radius: 6px;
+    border-left: 3px solid var(--accent-green);
+  }
+  
+  .scheduleItem.vip {
+    border-left-color: #DC2626;
+  }
+  
+  .scheduleTime {
+    font-weight: 600;
+    color: var(--text-primary);
+    min-width: 80px;
+    font-size: 0.875rem;
+  }
+  
+  .scheduleAddress {
+    flex: 1;
+    color: var(--text-primary);
+    font-size: 0.875rem;
+  }
+  
+  .addressDetail {
+    font-size: 0.8rem;
+    color: #64748B;
+    margin-top: 0.25rem;
+  }
+  
+  .schedulePriority {
+    padding: 0.25rem 0.75rem;
+    background: var(--accent-green);
+    color: var(--white);
+    border-radius: 20px;
+    font-size: 0.7rem;
+    margin-left: 0.5rem;
+    font-weight: 500;
+  }
+  
+  .schedulePriority.vip {
+    background: #DC2626;
+  }
+  
+  .emptySchedule {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-light);
+  }
+  
+  .hint {
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+  }
+  
+  @media (max-width: 768px) {
+    .scheduleItem {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    
+    .scheduleTime {
+      min-width: auto;
+    }
+    
+    .schedulePriority {
+      align-self: flex-end;
+    }
+  }

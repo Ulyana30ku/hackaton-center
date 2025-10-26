@@ -1,0 +1,77 @@
+  .card {
+    background: var(--white);
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  
+  /* Padding variants */
+  .padding-none {
+    padding: 0;
+  }
+  
+  .padding-sm {
+    padding: 1rem;
+  }
+  
+  .padding-md {
+    padding: 1.5rem;
+  }
+  
+  .padding-lg {
+    padding: 2rem;
+  }
+  
+  /* Shadow variants */
+  .shadow-none {
+    box-shadow: none;
+  }
+  
+  .shadow-sm {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .shadow-md {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  .shadow-lg {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  }
+  
+  /* Border */
+  .border {
+    border: 1px solid var(--border);
+  }
+  
+  /* Hover effect */
+  .hover:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  }
+  
+  /* Clickable */
+  .clickable {
+    cursor: pointer;
+  }
+  
+  .clickable:hover {
+    transform: translateY(-1px);
+  }
+  
+  /* Card parts */
+  .cardHeader {
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  
+  .cardContent {
+    margin-bottom: 1rem;
+  }
+  
+  .cardFooter {
+    padding-top: 1rem;
+    margin-top: 1rem;
+    border-top: 1px solid var(--border);
+  }

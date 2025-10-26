@@ -1,0 +1,46 @@
+.featuresList {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .featureItem {
+    display: flex;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: var(--white);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+  }
+  
+  .featureNumber {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--accent-green);
+    line-height: 1;
+  }
+  
+  .featureContent h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--text-primary);
+  }
+  
+  .featureContent p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 768px) {
+    .featureItem {
+      flex-direction: column;
+      text-align: center;
+      gap: 1rem;
+    }
+    
+    .featureNumber {
+      font-size: 2rem;
+    }
+  }

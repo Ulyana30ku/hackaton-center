@@ -1,0 +1,41 @@
+.featuresGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+  
+  .featureCard {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+  }
+  
+  .featureCard:hover {
+    transform: translateY(-4px);
+  }
+  
+  .featureIcon {
+    font-size: 3rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .featureCard h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .featureCard p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+  }
+  
+  @media (max-width: 768px) {
+    .featuresGrid {
+      grid-template-columns: 1fr;
+    }
+  }

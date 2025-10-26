@@ -1,0 +1,57 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Data files and models
+*.csv
+*.xlsx
+*.xls
+*.json
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.model
+*.pt
+*.pth
+*.bin
+data/
+models/
+outputs/
+results/
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# ML experiment tracking
+mlruns/
+wandb/

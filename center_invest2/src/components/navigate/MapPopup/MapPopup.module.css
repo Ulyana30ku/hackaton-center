@@ -1,0 +1,40 @@
+.popupContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem 0;
+}
+
+.timeInputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.popupActions {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.popupActions button {
+  min-width: 120px;
+}
+
+/* Адаптивность */
+@media (max-width: 480px) {
+  .timeInputs {
+    grid-template-columns: 1fr;
+  }
+  
+  .popupActions {
+    flex-direction: column;
+  }
+  
+  .popupActions button {
+    width: 100%;
+  }
+}
